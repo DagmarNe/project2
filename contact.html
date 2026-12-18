@@ -107,22 +107,22 @@
             <form class="row g-3 p-4 border rounded-3 bg-body shadow" action="https://tm-statweb.be/forms.php" method="post">
                 <div class="col-md-6">
                     <label for="contactFirstName" class="form-label"><strong>Voornaam:</strong></label>
-                    <input id="contactFirstName" class="form-control" required>
+                    <input id="contactFirstName" name="voornaam" class="form-control" required>
                 </div>
 
                 <div class="col-md-6">
                     <label for="csLastName" class="form-label"><strong>Familienaam:</strong></label>
-                    <input id="csLastName" class="form-control" required>
+                    <input id="csLastName" name="familienaam" class="form-control" required>
                 </div>
 
                 <div class="col-md-12">
                     <label for="csMail" class="form-label"><strong>Email:</strong></label>
-                    <input id="csMail" type="email" class="form-control" required>
+                    <input id="csMail" name="email" type="email" class="form-control" required>
                 </div>
 
                 <div class="col-12">
                     <label for="csSubj" class="form-label"><strong>Onderwerp:</strong></label>
-                    <select id="csSubj" class="form-select">
+                    <select id="csSubj" name="onderwerp" class="form-select">
                         <option selected>Selecteer een onderwerp</option>
                         <option value="1">Stage of werkplekleren</option>
                         <option value="2">Jobaanbieding</option>
@@ -136,7 +136,7 @@
 
                 <div class="col-12">
                     <label for="csMsg" class="form-label"><strong>Bericht:</strong></label>
-                    <textarea id="csMsg" class="form-control" rows="5"></textarea>
+                    <textarea id="csMsg" name="bericht" class="form-control" rows="5"></textarea>
                 </div>
 
                 <div class="col-12">
