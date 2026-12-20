@@ -2,13 +2,10 @@
     --accent: #bdf7fa;
     --button: #00838F;
     --headings: #102A43;
-    --text: #304356;
 
-    --bs-primary: #00838F;
     --bs-primary-rgb: 0, 131, 143;
-    --bs-secondary: #bbecf0;
+    --bs-info-rgb: 0, 131, 143;
     --bs-secondary-rgb: 187, 236, 240;
-    --bs-info-bg-subtle: #bdf7fa;
     --bs-body-font-family: 'Inter', sans-serif;
     --bs-body-color: #304356;
     --bs-heading-color: #102A43;
@@ -28,28 +25,23 @@ body {
     background: #F7FCFD url('../images/websiteachtergrond.jpg') center / cover no-repeat fixed;
 }  
 
-.naam {
-    color: var(--button);
-}
-
 .logo-n,
 .logo-dot {
     color: var(--accent)
 }
 
-.footer-teal {
-    background-color: var(--button);
-}
 .interesse-kaart .icoon {
     width: 64px;
     height: 64px;
 }
 
-.interesse-kaart {
+.interesse-kaart,
+.index-kaart {
     transition: transform .2s, box-shadow .2s;
 }
 
-.interesse-kaart:hover {
+.interesse-kaart:hover,
+.index-kaart:hover {
     transform: translateY(-5px);
     box-shadow: var(--bs-box-shadow) !important;
 }

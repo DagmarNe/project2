@@ -1,217 +1,527 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
+    <!-- https://devicon.dev/ -->
+    <!-- https://swiperjs.com/get-started -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Curriculum Vitae</title>
-    <link rel="stylesheet" href="./Resources/style.css">
+    <title>Curriculum Vitae - Dagmar Neys</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/png" href="./Resources/favicon/favicon-96x96.png" sizes="96x96">
-    <link rel="icon" type="image/svg+xml" href="./Resources/favicon/favicon.svg">
-    <link rel="shortcut icon" href="./Resources/favicon/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="./Resources/favicon/apple-touch-icon.png">
-    <link rel="manifest" href="./Resources/favicon/site.webmanifest">
+    <link rel="icon" type="image/png" href="./images/favicon/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="./images/favicon/favicon.svg">
+    <link rel="shortcut icon" href="./images/favicon/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="./images/favicon/apple-touch-icon.png">
+    <link rel="manifest" href="./images/favicon/site.webmanifest">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-    <!-- navigation -->
-    <nav>
-        <a href="index.html" class="logo"><span class="logo-d">D</span><span class="logo-n">N</span><span class="logo-dot">.</span></a>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="curriculumvitae.html" class="current">Curriculum Vitae</a></li>
-            <li><a href="interesses.html">Mijn interesses</a></li>
-            <li><a href="werkervaring.html">Mijn ervaring</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
+    <nav class="navbar navbar-expand-lg bg-primary fixed-top shadow-sm" data-bs-theme="dark">
+        <div class="container">
+            <a href="index.html" class="navbar-brand logo">
+                <strong>
+                    <span>D</span><span class="logo-n">N</span><span class="logo-dot">.</span>
+                </strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNav" aria-controls="mainNav"
+                    aria-expanded="false" aria-label="Menu openen">
+                    <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active text-decoration-underline link-offset-3" aria-current="page" href="curriculumvitae.html">Curriculum Vitae</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="interesses.html">Mijn interesses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
     </nav>
 
-    <header class="intro">
-        <h1>Curriculum Vitae</h1>
-    </header>
-    
-    <div class="cv">
-        <aside class="sideinfo">
-            <div class="profielfoto">
-                <img src="./Resources/afbeeldingen%20en%20iconen/CV%20foto.jpg" alt="foto van een rode panda">
-            </div>
-            <div class="sideinfotext">
-                <h2>Persoonlijke gegevens</h2>
-                <p><strong>Naam:</strong> Dagmar Neys</p>
-                <p><strong>Woonplaats:</strong> Limburg</p>
-                <p><strong>Geboortedatum:</strong> 14/10/1994</p>
-                <p><strong>Email:</strong> R0446816@student.thomasmore.be</p>
-                <p><strong>Linkedin:</strong> linkedin.com/in/dagmarneys</p>
-                <p><strong>Github:</strong> github.com/dagmarneys</p>
-            </div>
-
-            <div class="sideinfotext">
-                <h2>Vaardigheden</h2>
-                <div class="persoonlijkevaardigheden">
-                    <h3>Persoonlijke vaardigheden</h3>
-                    <ul>
-                        <li>Samenwerken</li>
-                        <li>Probleemoplossend denken</li>
-                        <li>Leergierigheid</li>
-                        <li>Teamgericht</li>
-                        <li>Behulpzaam</li>
-                        <li>Betrouwbaar</li>
-                    </ul>
+    <main class="container">
+        <div id="intro" class="py-5">
+            <div class="row flex-lg-row-reverse align-items-center g-4">
+                <div class="col-12 col-lg-5">
+                    <img src="images/curriculumvitae.jpg" class="figure-img img-thumbnail rounded-3 shadow" alt="contact afbeelding">
                 </div>
-                <div class="technischevaardigheden">
-                    <h3>Technische vaardigheden</h3>
-                    <ul>
-                        <li>HTML</li>
-                        <li>CSS</li>
-                        <li>C#</li>
-                        <li>ERD</li>
-                        <li>SQL</li>
-                        <li>MongoDB</li>
-                        <li>Windows 10/11</li>
-                        <li>MacOS</li>
-                        <li>Active Directory</li>
-                        <li>Jamf Pro</li>
-                        <li>Microsoft 365</li>
-                        <li>Intune</li>
-                        <li>Entra ID</li>
-                        <li>PowerShell</li>
-                        <li>Bash</li>
-                    </ul>
+
+                <div class="col-lg-7">
+                    <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Curriculum Vitae</h1>
+
+                    <div class="intro mx-auto mt-3">
+                        <p class="lead">Ik krijg energie van het oplossen van technische uitdagingen. 
+                            In bijna 10 jaar IT ben ik gegroeid van supportmedewerker tot System Engineer, 
+                            met een passie voor automatisatie en Mac-beheer.</p>
+                        <p>Nu zet ik de volgende stap: via het Graduaat Programmeren 
+                            aan Thomas More leer ik zelf applicaties bouwen.</p>
+                        <p class="fw-semibold">Mijn droom? 
+                            Als developer oplossingen maken die het werk van anderen makkelijker maken.</p>
+
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                            <a href="#cv" class="btn btn-primary btn-lg px-4 me-md-2">
+                                Bekijk mijn CV <span class="ps-3">&#8594;</span>
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
+        </div>
 
-            <div class="sideinfotext">
-                <div class="interessescv">
-                    <h2>Interesses</h2>
-                    <ul>
-                        <li>Wandelen en natuur</li>
-                        <li>Tekenen</li>
-                        <li>Fotografie</li>
-                        <li>Series & films</li>
-                        <li>Videogames & boardgames</li>
-                        <li>Technologie</li>
-                        <li>Piano</li>
+        <section id="cv" class="py-5">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card shadow rounded-4 overflow-hidden text-center mb-4">
+                        <div class="card-body p-4">
+                            <img src="images/cvfoto.jpg" class="img-thumbnail rounded-circle shadow-sm w-50 mb-3" alt="Foto van mezelf">
+                            <h2 class="h4 fw-bold mb-1">Dagmar Neys</h2>
+                            <p class="text-info text-uppercase small fw-semibold mb-1">Student Programmeren · System Engineer</p>
+                        </div>
+
+                        <ul class="list-group list-group-flush text-start">
+                            <li class="list-group-item d-flex align-items-center gap-3">
+                                <i class="bi bi-cake2-fill text-primary fs-5"></i> 14/10/1994 
+                            </li>
+                            <li class="list-group-item d-flex align-items-center gap-3">
+                                <i class="bi bi-geo-fill  text-primary fs-5"></i> Limburg
+                            </li>
+                            <li class="list-group-item d-flex align-items-center gap-3">
+                                <i class="bi bi-linkedin text-primary fs-5"></i>
+                                <a 
+                                    href="https://www.linkedin.com/in/dagmarneys" 
+                                    class="link-body-emphasis link-underline-opacity-0 link-underline-opacity-100-hover" 
+                                    target="_blank" 
+                                    rel="noopener">dagmarneys
+                                </a>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center gap-3">
+                                <i class="bi bi-github text-primary fs-5"></i>
+                                <a 
+                                    href="https://github.com/DagmarNe" 
+                                    class="link-body-emphasis link-underline-opacity-0 link-underline-opacity-100-hover" 
+                                    target="_blank" 
+                                    rel="noopener">DagmarNe
+                                </a>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center gap-3">
+                                <i class="bi bi-envelope fs-5 text-primary"></i>
+                                <a 
+                                    href="mailto:r0446816@student.thomasmore.be" 
+                                    class="icon-link icon-link-hover link-body-emphasis link-underline-primary link-underline-opacity-0 link-underline-opacity-100-hover link-offset-2" 
+                                    target="_blank" 
+                                    rel="noopener">r0446816@student.thomasmore.be
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="card shadow rounded-4 mb-4">
+                        <div class="card-body p-4">
+                            <h2 class="h5 fw-bold mb-4">
+                                <i class="bi bi-patch-check text-primary me-2"></i>Certificaten
+                            </h2>
+
+                            <ul class="list-group list-group-flush text-start">
+                                <li class="list-group-item px-0">
+                                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">Cybersecurity fundamentals
+                                        <span class="badge rounded-pill text-bg-primary">2026</span>
+                                    </div>
+                                </li>
+                                <li class="list-group-item px-0">
+                                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">Artificial Intelligence fundamentals
+                                        <span class="badge rounded-pill text-bg-primary">2026</span>
+                                    </div>
+                                </li>
+                                <li class="list-group-item px-0">
+                                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">Jamf 400
+                                        <span class="badge rounded-pill text-bg-primary">2022</span>
+                                    </div>
+                                </li>
+                                <li class="list-group-item px-0">
+                                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">Jamf 300
+                                        <span class="badge rounded-pill text-bg-primary">2021</span>
+                                    </div>
+                                </li>
+                                <li class="list-group-item px-0">
+                                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">Jamf 200
+                                        <span class="badge rounded-pill text-bg-primary">2021</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>                        
+                    </div>
+                    
+                    <div class="card shadow rounded-4">
+                        <div class="card-body p-4">
+                            <h2 class="h5 fw-bold mb-4">
+                                <i class="bi bi-translate text-primary me-2"></i>Talenkennis
+                            </h2>
+
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between">
+                                    <span class="fw-semibold">Nederlands</span>
+                                    <span class="badge text-bg-info text-white">Moedertaal</span>
+                                </div>
+                                <div class="progress mt-2" role="progressbar" aria-label="Nederlands" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar bg-primary w-100"></div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between">
+                                    <span class="fw-semibold">Engels</span>
+                                    <span class="badge text-bg-info text-white">Goed</span>
+                                </div>
+                                <div class="progress mt-2" role="progressbar" aria-label="Engels" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar bg-primary w-75"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="d-flex justify-content-between">
+                                    <span class="fw-semibold">Frans</span>
+                                    <span class="badge text-bg-info text-white">Basis</span>
+                                </div>
+                                <div class="progress mt-2" role="progressbar" aria-label="Frans" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar bg-primary w-25"></div>
+                                </div>
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+
+                 <div class="col-lg-8">
+                    <div class="card shadow rounded-4 mb-4">
+                        <div class="card-body p-4">
+                            <h2 class="h5 fw-bold mb-4">
+                                <i class="bi bi-briefcase-fill text-primary me-2"></i>Werkervaring
+                            </h2>
+
+                            <div class="border-start border-primary border-4 ps-3 mb-4">
+                                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                                    <h3 class="h6 fw-bold mb-0">System Engineer</h3>
+                                    <span class="badge rounded-pill text-bg-primary">03/2023 - heden</span>
+                                </div>
+                                <p class="text-body-secondary small mb-2">Sopra Steria</p>
+                                <ul class="mb-0">
+                                    <li>Oplossen van 3de lijns incidenten.</li>
+                                    <li>Oplossen van security incidenten binnen de MacOS omgeving.</li>
+                                    <li>Implementeren van nieuwe tools en oplossingen.</li>
+                                    <li>Voorbereiden en uitvoeren van changes.</li>
+                                    <li>Automatisatie van de omgeving.</li>
+                                </ul>
+                            </div>
+
+                            <div class="border-start border-info border-4 ps-3 mb-4">
+                                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                                    <h3 class="h6 fw-bold mb-0">First &amp; 2de lijn support</h3>
+                                    <span class="badge rounded-pill text-bg-primary">04/2020 - 03/2023</span>
+                                </div>
+                                <p class="text-body-secondary small mb-2">Ordina</p>
+                                <ul class="mb-0">
+                                    <li>1ste en 2de lijn support via telefoon, incident en in persoon.</li>
+                                    <li>Klaarmaken van laptops (Windows en MacOS) voor uitlevering.</li>
+                                    <li>Aanmaken van user accounts in Active Directory.</li>
+                                    <li>Beheren en automatiseren van de MacOS omgeving via Jamf.</li>
+                                </ul>
+                            </div>
+
+                            <div class="border-start border-info border-4 ps-3">
+                                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                                    <h3 class="h6 fw-bold mb-0">IT Support Officer</h3>
+                                    <span class="badge rounded-pill text-bg-primary">11/2016 - 04/2020</span>
+                                </div>
+                                <p class="text-body-secondary small mb-2">Tobania</p>
+                                <ul class="mb-0">
+                                    <li>1ste lijn support via telefoon, incident en onsite.</li>
+                                    <li>Klaarmaken en uitleveren van laptops.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card shadow rounded-4">
+                        <div class="card-body p-4">
+                            <h2 class="h5 fw-bold mb-4">
+                                <i class="bi bi-mortarboard-fill text-primary me-2"></i>Opleiding
+                            </h2>
+
+                            <div class="accordion" id="opleidingAccordion">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#opl1" aria-expanded="true" aria-controls="opl1">
+                                            <span class="flex-grow-1">Graduaat Programmeren</span>
+                                            <span class="badge text-bg-primary me-2">09/2026 - 06/2029</span>
+                                        </button>
+                                    </h3>
+                                    <div id="opl1" class="accordion-collapse collapse show" data-bs-parent="#opleidingAccordion">
+                                        <div class="accordion-body">
+                                            <p class="text-body-secondary small mb-2">Thomas More · Werktraject</p>
+                                            <div class="row">
+                                                <div class="col-4">
+                                                    <h4 class="fs-6 fw-semibold">Jaar 1</h4>
+                                                    <ul class="small mb-0">
+                                                        <li>Programming essentials</li>
+                                                        <li>OOP</li>
+                                                        <li>HTML</li>
+                                                        <li>CSS</li>
+                                                        <li>Bootstrap</li>
+                                                        <li>Javascript</li>
+                                                        <li>Data Moddelering</li>
+                                                        <li>SQL</li>
+                                                        <li>MongoDB</li>
+                                                        <li>Requirement analysis</li>
+                                                        <li>UML</li>
+                                                        <li>Soft Skills</li>
+                                                    </ul>
+                                                </div>
+
+                                                <div class="col-4">
+                                                    <h4 class="fs-6 fw-semibold">Jaar 2</h4>
+                                                    <ul class="small mb-0">
+                                                        <li>Programming Advanced</li>
+                                                        <li>.NET</li>
+                                                        <li>Frontend frameworks</li>
+                                                        <li>Mobile development</li>
+                                                    </ul>
+                                                </div>
+
+                                                <div class="col-4">
+                                                    <h4 class="fs-6 fw-semibold">Jaar 3</h4>
+                                                    <ul class="small mb-0">
+                                                        <li>Backend frameworks</li>
+                                                        <li>.NET</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#opl2" aria-expanded="false" aria-controls="opl2">
+                                            <span class="flex-grow-1">IT-medewerker</span>
+                                            <span class="badge text-bg-primary ms-auto me-1">2016</span>
+                                        </button>
+                                    </h3>
+
+                                    <div id="opl2" class="accordion-collapse collapse" data-bs-parent="#opleidingAccordion">
+                                        <div class="accordion-body">
+                                            <p class="text-body-secondary small mb-2">VDAB</p>
+                                            <ul class="small mb-0">
+                                                <li>SharePoint Server</li>
+                                                <li>Exchange Server</li>
+                                                <li>Active Directory</li>
+                                                <li>Windows Server</li>
+                                                <li>Windows Client</li>
+                                                <li>Microsoft Office</li>
+                                                <li>CCNA 1</li>
+                                                <li>ITIL</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#opl3" aria-expanded="false" aria-controls="opl3">
+                                            <span class="flex-grow-1">TSO Hotel</span>
+                                            <span class="badge text-bg-primary ms-auto me-1">09/2007 - 06/2013</span>
+                                        </button>
+                                    </h3>
+
+                                    <div id="opl3" class="accordion-collapse collapse" data-bs-parent="#opleidingAccordion">
+                                        <div class="accordion-body">
+                                            <p class="text-body-secondary small mb-2">Sint-Lutgardis</p>
+                                            Secundair onderwijs, richting Hotel.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="py-5">
+            <h2 class="sectie-titel text-center mt-3 mb-4">Technische vaardigheden</h2>
+            
+            <div class="swiper skills-swiper pb-5">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="card h-100 shadow-sm rounded-4 text-center p-3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" class="w-50 mx-auto mb-2" alt="HTML logo">
+                            <p class="fw-semibold mb-0">HTML</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100 shadow-sm rounded-4 text-center p-3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" class="w-50 mx-auto mb-2" alt="CSS logo">
+                            <p class="fw-semibold mb-0">CSS</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100 shadow-sm rounded-4 text-center p-3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" class="w-50 mx-auto mb-2" alt="Bootstrap logo">
+                            <p class="fw-semibold mb-0">Bootstrap</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100 shadow-sm rounded-4 text-center p-3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" class="w-50 mx-auto mb-2" alt="C# logo">
+                            <p class="fw-semibold mb-0">C#</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100 shadow-sm rounded-4 text-center p-3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" class="w-50 mx-auto mb-2" alt="SQL logo">
+                            <p class="fw-semibold mb-0">SQL</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100 shadow-sm rounded-4 text-center p-3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" class="w-50 mx-auto mb-2" alt="macOS logo">
+                            <p class="fw-semibold mb-0">MongoDB</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100 shadow-sm rounded-4 text-center p-3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" class="w-50 mx-auto mb-2" alt="Bash logo">
+                            <p class="fw-semibold mb-0">Bash</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100 shadow-sm rounded-4 text-center p-3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" class="w-50 mx-auto mb-2" alt="PowerShell logo">
+                            <p class="fw-semibold mb-0">PowerShell</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100 shadow-sm rounded-4 text-center p-3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg" class="w-50 mx-auto mb-2" alt="PowerShell logo">
+                            <p class="fw-semibold mb-0">Apple</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100 shadow-sm rounded-4 text-center p-3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" class="w-50 mx-auto mb-2" alt="PowerShell logo">
+                            <p class="fw-semibold mb-0">Windows</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100 shadow-sm rounded-4 text-center p-3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" class="w-50 mx-auto mb-2" alt="PowerShell logo">
+                            <p class="fw-semibold mb-0">Github</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card h-100 shadow-sm rounded-4 text-center p-3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/confluence/confluence-original.svg" class="w-50 mx-auto mb-2" alt="PowerShell logo">
+                            <p class="fw-semibold mb-0">Confluence</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="bg-primary mt-5" data-bs-theme="dark">
+        <div class="container py-5">
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <a href="index.html" class="navbar-brand logo d-inline-block mb-2">
+                        <strong>
+                            <span class="logo-d text-white">D</span><span class="logo-n">N</span><span class="logo-dot">.</span>
+                        </strong>
+                    </a>
+                    <p class="footer-text text-white">Studente Graduaat programmeren</p>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h2 class="fs-6 fw-bold text-white pb-2 text-decoration-underline link-offset-3">Pagina's</h2>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2">
+                            <a href="index.html" class="nav-link p-0 text-white">Home</a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a href="curriculumvitae.html" class="nav-link p-0 text-white">Curriculum Vitae</a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a href="interesses.html" class="nav-link p-0 text-white">Mijn interesses</a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a href="contact.html" class="nav-link p-0 text-white">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h2 class="fs-6 fw-bold text-white pb-2 text-decoration-underline link-offset-3">Volg mij</h2>
+                    <ul class="nav gap-3 social-icons">
+                        <li class="nav-item">
+                            <a href="https://www.linkedin.com/in/dagmarneys" class="nav-link p-0 text-white fs-3" aria-label="LinkedIn" target="_blank" rel="noopener">
+                                <i class="bi bi-linkedin" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="https://github.com/DagmarNe" class="nav-link p-0 text-white fs-3" aria-label="GitHub" target="_blank" rel="noopener">
+                                <i class="bi bi-github" aria-hidden="true"></i>
+                            </a>
+                        </li>
                     </ul>
                 </div>
             </div>
-        </aside>
 
-        <main class="cvcontent">
-            <section class="opleiding">
-                <h2>Opleiding</h2>
-                <div class="tegelopleiding">
-                    <div class="namecontainer">
-                        <h3>Thomas More Geel</h3>
-                        <p>09/2026 - 06/2029</p>
-                    </div>
-                    <h4>Graduaat Programmeren</h4>
-                </div>
-                <div class="tegelopleiding">
-                    <div class="namecontainer">
-                        <h3>CVO De Oranjerie</h3>
-                        <p>2016</p>
-                    </div>
-                    <h4>IT Medewerker</h4>
-                </div>
-                <div class="tegelopleiding">
-                    <div class="namecontainer">
-                        <h3>Sint-Lutgardis Instituut Mol</h3>
-                        <p>09/2007 - 06/2013</p>
-                    </div>
-                    <h4>TSO Hotel</h4>
-                </div>
-            </section>
-
-            <section class="werkervaringcv">
-                <h2>Werkervaring</h2>
-                <div class="tegelervaringcv">
-                    <div class="namecontainer">
-                        <h3>MacOS System Design Engineer</h3>
-                        <p>03/2023 - heden</p>
-                    </div>
-                    <h4>Sopra Steria</h4>
-                    <ul>
-                        <li>Oplossen van 3de lijns incidenten</li>
-                        <li>Oplossen van security incidenten binnen de MacOS omgeving.</li>
-                        <li>Implementeren van nieuwe tools en oplossingen.</li>
-                        <li>Voorbereiden en uitvoeren van changes.</li>
-                        <li>Automatisatie van de omgeving.</li>
-                    </ul>
-                </div>
-
-                <div class="tegelervaringcv">
-                    <div class="namecontainer">
-                        <h3>2de lijn support</h3>
-                        <p>04/2020 - 03/2023</p>
-                    </div>
-                    <h4>Ordina</h4>
-                    <ul>
-                        <li>1ste en 2de lijn support via telefoon, incident en in persoon.</li>
-                        <li>Klaarmaken van laptops (Windows en MacOS) voor uitlevering</li>
-                        <li>Aanmaken van user accounts in Active Directory</li>
-                        <li>Beheren en automatiseren van de MacOS omgeving via Jamf.</li>
-                    </ul>
-                </div>
-
-                <div class="tegelervaringcv">
-                    <div class="namecontainer">
-                        <h3>IT Support Officer</h3>
-                        <p>11/2016 - 04/2020</p>
-                    </div>
-                    <h4>Tobania</h4>
-                    <ul>
-                        <li>1ste lijn support via telefoon, incident en onsite.</li>
-                        <li>Klaarmaken en uitleveren van laptops.</li>
-                    </ul>
-                </div>
-            </section>
-
-            <section class="certificaten">
-                <h2>Certificaten</h2>
-                <table>
-                    <caption>Behaalde Certificaten</caption>
-                    <tr>
-                        <td>Artificial Intelligence Fundamentals</td>
-                        <td><span>2026</span></td>
-                    </tr>
-                    <tr>
-                        <td>Cybersecurity Fundamentals</td>
-                        <td><span>2026</span></td>
-                    </tr>
-                    <tr>
-                        <td>Jamf 400</td>
-                        <td><span>2022</span></td>
-                    </tr>
-                    <tr>
-                        <td>Jamf 300</td>
-                        <td><span>2021</span></td>
-                    </tr>
-                    <tr>
-                        <td>Jamf 200</td>
-                        <td><span>2021</span></td>
-                    </tr>
-                    <tr>
-                        <td>Itil V3</td>
-                        <td><span>2016</span></td>
-                    </tr>
-                </table>
-            </section>
-
-            <section class="talen">
-                <h2>Talen</h2>
-                <div class="taal">
-                    <p><strong>Nederlands:</strong> Moedertaal</p>
-                </div>
-                <div class="taal">
-                    <p><strong>Engels:</strong> Vloeiend</p>
-                </div>
-            </section>
-        </main>
-    </div>
-
-    <footer>
-        <p>&copy; 2026 Dagmar Neys.</p>
+            <div class="pt-4 mt-4 border-top border-light-subtle">
+                <p class="footer-text mb-0 text-white">© 2026 Dagmar Neys. Alle rechten voorbehouden.</p>
+            </div>
+        </div>
     </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        new Swiper('.skills-swiper', {
+            slidesPerView: 3,
+            spaceBetween: 16,
+            loop: true,
+            autoplay: { delay: 2500, disableOnInteraction: false },
+            pagination: { el: '.swiper-pagination', clickable: true },
+            breakpoints: {
+                768: { slidesPerView: 4 },
+                992: { slidesPerView: 5 }
+            }
+        });
+    </script>
 </body>
 </html>
