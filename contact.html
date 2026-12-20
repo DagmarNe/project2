@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
     <title>Contact - Dagmar Neys</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -87,43 +88,45 @@
         </div>
 
         <div class="row row-cols-1 g-4 py-5">
-            <form class="row g-3 p-4 border rounded-3 bg-body shadow" action="https://tm-statweb.be/forms.php" method="post">
-                <div class="col-md-6">
-                    <label for="contactFirstName" class="form-label"><strong>Voornaam:</strong></label>
-                    <input id="contactFirstName" name="voornaam" class="form-control" required>
-                </div>
+            <form class="p-4 border rounded-3 bg-body shadow" action="https://tm-statweb.be/forms.php" method="post">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label for="contactFirstName" class="form-label"><strong>Voornaam:</strong></label>
+                        <input id="contactFirstName" name="voornaam" class="form-control" required>
+                    </div>
 
-                <div class="col-md-6">
-                    <label for="csLastName" class="form-label"><strong>Familienaam:</strong></label>
-                    <input id="csLastName" name="familienaam" class="form-control" required>
-                </div>
+                    <div class="col-md-6">
+                        <label for="csLastName" class="form-label"><strong>Familienaam:</strong></label>
+                        <input id="csLastName" name="familienaam" class="form-control" required>
+                    </div>
 
-                <div class="col-md-12">
-                    <label for="csMail" class="form-label"><strong>Email:</strong></label>
-                    <input id="csMail" name="email" type="email" class="form-control" required>
-                </div>
+                    <div class="col-md-12">
+                        <label for="csMail" class="form-label"><strong>Email:</strong></label>
+                        <input id="csMail" name="email" type="email" class="form-control" required>
+                    </div>
 
-                <div class="col-12">
-                    <label for="csSubj" class="form-label"><strong>Onderwerp:</strong></label>
-                    <select id="csSubj" name="onderwerp" class="form-select">
-                        <option selected>Selecteer een onderwerp</option>
-                        <option value="1">Stage of werkplekleren</option>
-                        <option value="2">Jobaanbieding</option>
-                        <option value="3">Samenwerking aan een project</option>
-                        <option value="4">Vraag over een project</option>
-                        <option value="5">Feedback op mijn portfolio</option>
-                        <option value="6">Netwerken</option>
-                        <option value="7">Andere vraag</option>
-                    </select>
-                </div>
+                    <div class="col-12">
+                        <label for="csSubj" class="form-label"><strong>Onderwerp:</strong></label>
+                        <select id="csSubj" name="onderwerp" class="form-select">
+                            <option selected>Selecteer een onderwerp</option>
+                            <option value="1">Stage of werkplekleren</option>
+                            <option value="2">Jobaanbieding</option>
+                            <option value="3">Samenwerking aan een project</option>
+                            <option value="4">Vraag over een project</option>
+                            <option value="5">Feedback op mijn portfolio</option>
+                            <option value="6">Netwerken</option>
+                            <option value="7">Andere vraag</option>
+                        </select>
+                    </div>
 
-                <div class="col-12">
-                    <label for="csMsg" class="form-label"><strong>Bericht:</strong></label>
-                    <textarea id="csMsg" name="bericht" class="form-control" rows="5"></textarea>
-                </div>
+                    <div class="col-12">
+                        <label for="csMsg" class="form-label"><strong>Bericht:</strong></label>
+                        <textarea id="csMsg" name="bericht" class="form-control" rows="5"></textarea>
+                    </div>
 
-                <div class="col-12">
-                    <button class="btn btn-primary px-4" type="submit"><strong>Verstuur</strong> &#8594;</button>
+                    <div class="col-12">
+                        <button class="btn btn-primary px-4" type="submit"><strong>Verstuur</strong> &#8594;</button>
+                    </div>
                 </div>
             </form>
         </div>
